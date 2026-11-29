@@ -6,7 +6,7 @@
 
 | Roll Number | Modules |
 |-------------|---------|
-| Dania Mustafa | 25F-0627 | Graphics module (graphics.inc): VGA Mode 13h, palette, frame buffer, rectangles, sprites, ROM-font text, HUD |
+| 25F-0627 | Graphics module (graphics.inc): VGA Mode 13h, palette, frame buffer, rectangles, sprites, ROM-font text, HUD |
 | 25F-0690 | Game logic (logic.inc): keyboard ISR, timing, physics, tile collision, blocks, mushroom, Goombas, scoring, camera |
 | 25F-0805 | Screens & integration (mario.asm, screens.inc): main loop, state machine, title/pause/win/game-over screens, build, testing |
 
