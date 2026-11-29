@@ -28,6 +28,7 @@ The program implements:
 ## 2. Build and run in DOSBox
 
 nasm -f bin mario.asm -o MARIO.COM
+
 MARIO.COM
 
 ### Course Information
